@@ -8,25 +8,23 @@
 <meta property="og:title" content="minipa｜街の小さな駐輪スペース">
 <meta property="og:description" content="停める場所がない。困っていませんか？空いてるすき間を、自転車・バイクの駐輪スペースに。">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://otaro416-cell.github.io/rahmet/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='15' r='15' fill='%23f6c343'/%3E%3Ctext x='15' y='21' text-anchor='middle' font-family='Arial' font-weight='900' font-size='17' fill='%231e2858'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://otaro416-cell.github.io/minipa/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='15' r='15' fill='%231689c4'/%3E%3Ctext x='15' y='21' text-anchor='middle' font-family='Arial' font-weight='900' font-size='17' fill='%23ffffff'%3EP%3C/text%3E%3C/svg%3E">
 <title>minipa｜街の小さな駐輪スペース</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
 <style>
-/* Layout: 色の帯（カラーブロック）でセクションを区切る。見本は3枚の色違いの便箋を横に並べる。
-   明るい配色ひとつで仕上げる（ダークモードでも同じ見た目） */
+/* Layout: 水色と白の帯でセクションを区切る。明るい配色ひとつで仕上げる（ダークモードでも同じ見た目） */
 :root {
   --paper: #ffffff;
-  --ink: #1a1a1a;
-  --sub: #5c5c5c;
-  --red: #e8553e;
-  --yellow: #f6c343;
-  --blue: #3d8bd4;
-  --green: #2b9670;
-  --pink: #f4b3c2;
-  --navy: #1e2858;
+  --ink: #0b2f45;
+  --sub: #4a6577;
+  --deep: #1689c4;
+  --sky: #5bc0eb;
+  --pale: #e6f4fb;
+  --mist: #cdebf8;
+  --night: #0b2f45;
   --font-ja: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
   --font-latin: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
@@ -38,7 +36,7 @@ body { background: var(--paper); color: var(--ink); font-family: var(--font-ja);
 h1, h2, h3 { margin: 0; font-weight: 900; line-height: 1.45; }
 p, dl, dd, ol { margin: 0; }
 a { color: inherit; }
-:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--deep); outline-offset: 3px; }
 
 /* 言葉の途中で改行しないためのかたまり */
 .nw { display: inline-block; }
@@ -60,11 +58,11 @@ a { color: inherit; }
 .hero .inner { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; padding-block: 40px 80px; }
 .hero .inner > * { min-width: 0; }
 .hero h1 { font-size: clamp(32px, 5.4vw, 60px); line-height: 1.35; letter-spacing: .01em; }
-.hero h1 .hl { color: var(--red); }
+.hero h1 .hl { color: var(--deep); }
 .hero .lead { margin-top: 24px; font-size: 16px; color: var(--sub); max-width: 28em; }
 .hero .cta-row { margin-top: 32px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-.btn { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 700; padding: 14px 30px; border-radius: 4px; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
-.btn:hover { background: var(--red); }
+.btn { display: inline-block; background: var(--deep); color: var(--paper); text-decoration: none; font-weight: 700; padding: 14px 30px; border-radius: 4px; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.btn:hover { background: var(--ink); }
 .hero .price { font-size: 14px; }
 .hero .price b { font-family: var(--font-latin); font-size: 22px; font-weight: 800; }
 .art { width: 100%; max-width: 440px; justify-self: end; aspect-ratio: 1; }
@@ -77,22 +75,22 @@ a { color: inherit; }
 .sec-head h2 { font-size: clamp(22px, 3.2vw, 32px); }
 .cards { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .card { border-radius: 6px; padding: 26px 24px 28px; display: grid; gap: 18px; align-content: start; }
-.card.c1 { background: var(--yellow); }
-.card.c2 { background: var(--pink); }
-.card.c3 { background: #bfe0f7; }
+.card.c1 { background: var(--pale); }
+.card.c2 { background: var(--mist); }
+.card.c3 { background: #fff; box-shadow: inset 0 0 0 2px var(--mist); }
 .card .tag { font-family: var(--font-latin); font-size: 12px; font-weight: 700; letter-spacing: .06em; display: flex; justify-content: space-between; gap: 8px; }
-.card .review { font-size: 13px; line-height: 1.8; padding-bottom: 18px; border-bottom: 1.5px dashed rgba(26,26,26,.35); }
+.card .review { font-size: 13px; line-height: 1.8; padding-bottom: 18px; border-bottom: 1.5px dashed rgba(11,47,69,.3); }
 .card .review span { display: block; font-weight: 700; margin-bottom: 4px; }
 .card .reply-label { font-size: 12px; font-weight: 700; }
 .card .reply { font-size: 14px; line-height: 1.9; white-space: pre-line; }
 
 /* About（紺の帯） */
-.about { background: var(--navy); color: #fff; }
+.about { background: var(--deep); color: #fff; }
 .about .inner { padding-block: 88px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
 .about .inner > * { min-width: 0; }
-.about .kicker { color: var(--yellow); }
+.about .kicker { color: var(--mist); }
 .about h2 { margin-top: 10px; font-size: clamp(24px, 3.4vw, 36px); }
-.about p { color: rgba(255,255,255,.82); }
+.about p { color: rgba(255,255,255,.92); }
 .about p + p { margin-top: 14px; }
 
 /* Steps */
@@ -100,55 +98,64 @@ a { color: inherit; }
 .steps { list-style: none; padding: 0; margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
 .steps li { display: grid; gap: 10px; align-content: start; }
 .steps .num { font-family: var(--font-latin); font-weight: 800; font-size: 56px; line-height: 1; }
-.steps li:nth-child(1) .num { color: var(--red); }
-.steps li:nth-child(2) .num { color: var(--blue); }
-.steps li:nth-child(3) .num { color: var(--green); }
+.steps li:nth-child(1) .num { color: var(--sky); }
+.steps li:nth-child(2) .num { color: var(--deep); }
+.steps li:nth-child(3) .num { color: var(--ink); }
 .steps h3 { font-size: 18px; }
 .steps p { color: var(--sub); }
 
 /* Price（赤の帯） */
-.price-band { background: var(--red); color: #fff; }
+.price-band { background: var(--pale); color: var(--ink); }
 .price-band .inner { padding-block: 80px; display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: center; }
 .price-band .inner > * { min-width: 0; }
-.price-band .kicker { color: var(--ink); }
+.price-band .kicker { color: var(--deep); }
+.amount { color: var(--deep); }
 .amount { font-family: var(--font-latin); font-weight: 800; font-size: clamp(56px, 9vw, 96px); line-height: 1; margin-top: 8px; letter-spacing: -.02em; }
 .amount small { font-family: var(--font-ja); font-size: 16px; font-weight: 700; margin-left: 6px; letter-spacing: 0; }
-.free { margin-top: 16px; display: inline-block; background: var(--yellow); color: var(--ink); font-weight: 900; padding: 4px 14px; border-radius: 3px; }
+.free { margin-top: 16px; display: inline-block; background: var(--ink); color: #fff; font-weight: 900; padding: 4px 14px; border-radius: 3px; }
 .includes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.includes div { background: rgba(255,255,255,.14); border-radius: 6px; padding: 16px 18px; font-weight: 700; }
-.includes span { display: block; font-weight: 400; font-size: 13px; color: rgba(255,255,255,.85); margin-top: 2px; }
+.includes div { background: #fff; border-radius: 6px; padding: 16px 18px; font-weight: 700; }
+.includes span { display: block; font-weight: 400; font-size: 13px; color: var(--sub); margin-top: 2px; }
 
 /* Name（緑の帯） */
-.name { background: var(--green); color: #fff; }
+.name { background: var(--sky); color: var(--ink); }
 .name .inner { padding-block: 88px; display: grid; grid-template-columns: auto 1fr; gap: 56px; align-items: center; }
 .name .inner > * { min-width: 0; }
-.word { font-family: var(--font-latin); font-weight: 800; font-size: clamp(52px, 9vw, 110px); line-height: 1; color: var(--yellow); letter-spacing: -.01em; }
+.word { font-family: var(--font-latin); font-weight: 800; font-size: clamp(52px, 9vw, 110px); line-height: 1; color: #fff; letter-spacing: -.01em; }
 .word-sub { margin-top: 12px; font-weight: 700; }
-.name p.body { color: rgba(255,255,255,.9); }
+.name p.body { color: var(--ink); }
 .name p.body + p.body { margin-top: 14px; }
 
 /* FAQ */
 .faq-band .inner { padding-block: 88px; display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; }
 .faq-band .inner > * { min-width: 0; }
-.faq div { padding-block: 18px; border-bottom: 1.5px solid var(--ink); }
+.faq div { padding-block: 18px; border-bottom: 1.5px solid var(--mist); }
 .faq div:first-child { padding-top: 0; }
 .faq dt { font-weight: 700; }
 .faq dd { color: var(--sub); margin-top: 4px; }
 
 /* Signup（黄色の帯） */
-.signup { background: var(--yellow); }
+.signup { background: var(--mist); }
 .signup .inner { padding-block: 80px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
 .signup .inner > * { min-width: 0; }
 .signup h2 { margin-top: 10px; font-size: clamp(24px, 3.4vw, 36px); }
 .form { display: grid; gap: 18px; }
 .form label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; }
-.form input, .form select { font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 2px solid var(--ink); border-radius: 4px; padding: 10px 12px; width: 100%; }
+.form input, .form select { font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 2px solid var(--deep); border-radius: 4px; padding: 10px 12px; width: 100%; }
 .form .btn { justify-self: start; }
 .form-msg { font-weight: 700; }
+.hint { font-size: 12px; font-weight: 400; color: var(--sub); }
+.examples { margin-top: 28px; display: grid; gap: 12px; }
+.examples h3 { font-size: 15px; }
+.ex { background: #fff; border-radius: 6px; padding: 14px 16px; font-size: 13px; line-height: 1.8; }
+.ex b { display: block; color: var(--deep); margin-bottom: 4px; }
+.ex dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; }
+.ex dt { color: var(--sub); }
+.ex dd { font-weight: 700; }
 .consent { font-size: 12px; }
 .form .btn:disabled { opacity: .5; cursor: wait; }
 
-footer { background: var(--ink); color: #fff; }
+footer { background: var(--night); color: #fff; }
 footer .inner { padding-block: 32px 40px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; }
 footer b { font-family: var(--font-latin); font-weight: 800; font-size: 18px; }
 
@@ -169,7 +176,7 @@ footer b { font-family: var(--font-latin); font-weight: 800; font-size: 18px; }
   .reveal { transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0s); }
   .reveal.pre { opacity: 0; transform: translateY(36px); }
   .card { transition: transform .5s cubic-bezier(.2,.7,.2,1), opacity .9s, box-shadow .35s; transition-delay: var(--d, 0s); }
-  .card:hover { transform: translateY(-6px) rotate(-.6deg); box-shadow: 0 14px 30px -18px rgba(26,26,26,.45); }
+  .card:hover { transform: translateY(-6px) rotate(-.6deg); box-shadow: 0 14px 30px -18px rgba(11,47,69,.45); }
   .card.c2:hover { transform: translateY(-6px) rotate(.6deg); }
 
   .word.play .ch { display: inline-block; animation: drop .7s calc(var(--i) * 80ms) cubic-bezier(.3,1.5,.5,1) both; }
@@ -204,8 +211,8 @@ footer b { font-family: var(--font-latin); font-weight: 800; font-size: 18px; }
   <div class="inner">
     <a class="mark" href="#top" id="top" aria-label="minipa">
       <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
-        <circle cx="15" cy="15" r="15" fill="#f6c343"/>
-        <text x="15" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="17" fill="#1e2858">P</text>
+        <circle cx="15" cy="15" r="15" fill="#1689c4"/>
+        <text x="15" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="17" fill="#ffffff">P</text>
       </svg>
       <b>minipa</b>
     </a>
@@ -229,14 +236,14 @@ footer b { font-family: var(--font-latin); font-weight: 800; font-size: 18px; }
       </div>
     </div>
     <svg class="art" viewBox="0 0 400 400" role="img" aria-label="色とりどりの図形と、駐輪場のPマークのイラスト">
-      <rect class="s" style="--d:.05s" x="0" y="0" width="200" height="200" fill="#3d8bd4"/>
-      <rect class="s" style="--d:.15s" x="200" y="0" width="200" height="200" fill="#f4b3c2"/>
-      <rect class="s" style="--d:.25s" x="0" y="200" width="200" height="200" fill="#2b9670"/>
-      <rect class="s" style="--d:.35s" x="200" y="200" width="200" height="200" fill="#1e2858"/>
-      <g class="px" data-k="-0.12"><circle class="s sun" style="--d:.55s" cx="100" cy="100" r="70" fill="#f6c343"/></g>
-      <g class="px" data-k="0.06"><path class="s fan" style="--d:.65s" d="M200 200a200 200 0 0 1 200-200v200z" fill="#e8553e"/></g>
-      <g class="px" data-k="-0.05"><path class="s hill" style="--d:.75s" d="M0 400a100 100 0 0 1 200 0z" fill="#ffffff"/></g>
-      <g class="px" data-k="0.1"><circle class="s ring" style="--d:.85s" cx="300" cy="300" r="56" fill="none" stroke="#f6c343" stroke-width="22" stroke-dasharray="250 102"/><text class="s" style="--d:1s" x="300" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="64" fill="#ffffff">P</text></g>
+      <rect class="s" style="--d:.05s" x="0" y="0" width="200" height="200" fill="#5bc0eb"/>
+      <rect class="s" style="--d:.15s" x="200" y="0" width="200" height="200" fill="#e6f4fb"/>
+      <rect class="s" style="--d:.25s" x="0" y="200" width="200" height="200" fill="#cdebf8"/>
+      <rect class="s" style="--d:.35s" x="200" y="200" width="200" height="200" fill="#1689c4"/>
+      <g class="px" data-k="-0.12"><circle class="s sun" style="--d:.55s" cx="100" cy="100" r="70" fill="#ffffff"/></g>
+      <g class="px" data-k="0.06"><path class="s fan" style="--d:.65s" d="M200 200a200 200 0 0 1 200-200v200z" fill="#5bc0eb"/></g>
+      <g class="px" data-k="-0.05"><path class="s hill" style="--d:.75s" d="M0 400a100 100 0 0 1 200 0z" fill="#1689c4"/></g>
+      <g class="px" data-k="0.1"><circle class="s ring" style="--d:.85s" cx="300" cy="300" r="56" fill="none" stroke="#ffffff" stroke-width="22" stroke-dasharray="250 102"/><text class="s" style="--d:1s" x="300" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="64" fill="#ffffff">P</text></g>
     </svg>
   </div>
 </div>
@@ -347,6 +354,11 @@ footer b { font-family: var(--font-latin); font-weight: 800; font-size: 18px; }
     <div>
       <p class="kicker latin">Pre-registration</p>
       <h2 id="signup-h"><span class="nw">公開の準備ができたら、</span><span class="nw">いちばんに</span><span class="nw">お知らせします。</span></h2>
+      <div class="examples">
+        <h3>記入例</h3>
+        <div class="ex"><b>停めたい方</b><dl><dt>登録の種類</dt><dd>停めたい（利用したい）</dd><dt>エリア</dt><dd>四条河原町</dd><dt>お名前</dt><dd>空欄でもOK</dd><dt>メール</dt><dd>you@example.com</dd></dl></div>
+        <div class="ex"><b>場所を貸したい方</b><dl><dt>登録の種類</dt><dd>場所を貸したい</dd><dt>エリア</dt><dd>四条烏丸</dd><dt>店名</dt><dd>カフェ四条（裏の通路に自転車3台ほど）</dd><dt>メール</dt><dd>shop@example.com</dd></dl></div>
+      </div>
     </div>
     <form class="form" id="signup-form" novalidate>
       <label for="f-role">登録の種類
@@ -359,8 +371,8 @@ footer b { font-family: var(--font-latin); font-weight: 800; font-size: 18px; }
           <option>四条河原町</option><option>四条烏丸</option><option>四条大宮</option><option>祇園四条</option><option>その他</option>
         </select>
       </label>
-      <label for="f-shop">お名前・店名（場所を貸したい方は必須）<input id="f-shop" name="shop" placeholder="四条〇〇商店"></label>
-      <label for="f-mail">メールアドレス<input id="f-mail" name="mail" type="email" placeholder="you@example.com"></label>
+      <label for="f-shop">お名前・店名（場所を貸したい方は必須）<input id="f-shop" name="shop" placeholder="例：カフェ四条（裏の通路に自転車3台ほど）"><span class="hint">停めたい方は空欄でOK。貸したい方は、場所のようすも一言あると助かります。</span></label>
+      <label for="f-mail">メールアドレス<input id="f-mail" name="mail" type="email" placeholder="例：you@example.com"><span class="hint">お知らせはこのアドレスに届きます。</span></label>
       <p class="consent">登録すると、<a href="privacy.html">プライバシーポリシー</a>に同意したものとみなします。</p>
       <button class="btn" type="submit">登録する</button>
       <p class="form-msg" id="form-msg" hidden></p>
