@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://otaro416-cell.github.io/minipa/sitemap.xml
